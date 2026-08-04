@@ -3436,6 +3436,23 @@ body.menu-open {
   margin-bottom: 6px;
 }
 
+/* CV document only: centered "Oxford" header (resume stays left-aligned) */
+.document-view[data-doc-view="cv"] .cv-header {
+  text-align: center;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+.document-view[data-doc-view="cv"] .cv-contact-grid {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 16px;
+}
+.document-view[data-doc-view="cv"] .cv-contact-label {
+  min-width: 0;
+}
+
 .cv-name {
   font-family: 'Times New Roman', Times, serif;
   font-size: 18pt;
