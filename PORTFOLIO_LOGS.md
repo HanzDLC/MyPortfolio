@@ -12,6 +12,9 @@ Format:
 
 ---
 
+## 2026-12-29 — Added ERP workspace to homepage work
+- Added the ERP & AI Proposal Workspace to the homepage Selected Works list using its existing proposal-tool image.
+
 ## 2026-12-29 — Added The Way imagery to homepage work
 - Added The Way Church to the homepage Selected Works list so its project image appears on the homepage as well as the Projects page.
 

@@ -34,6 +34,7 @@ FEATURED_WORK_IDS = (
     "hermes-modal",
     "drivexp-modal",
     "the-way-church-website-modal",
+    "ai-proposal-builder-modal",
     "mvp-school-mis-modal",
     "openclaw-modal",
 )
