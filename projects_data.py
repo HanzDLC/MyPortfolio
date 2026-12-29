@@ -11,6 +11,7 @@ def get_projects():
                     "title": "The Way Church Website & Dashboard",
                     "card_description": "Created The Way Church's public website in Iloilo City, now live at thewaychurch.ph, and am building its church dashboard.",
                     "tags": ["Next.js 16", "React", "TypeScript", "Live Website", "Dashboard"],
+                    "image": "images/The Way Church/home-hero.webp",
                     "has_modal": False,
                     "container_link": "https://thewaychurch.ph",
                     "placeholder_icon": """<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z\"/><path d=\"M4 5.5v16\"/><path d=\"M8 7h8M8 11h8M8 15h5\"/></svg>""",
