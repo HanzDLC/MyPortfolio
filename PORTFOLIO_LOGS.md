@@ -12,6 +12,9 @@ Format:
 
 ---
 
+## 2026-12-29 — Added The Way imagery to homepage work
+- Added The Way Church to the homepage Selected Works list so its project image appears on the homepage as well as the Projects page.
+
 ## 2026-12-29 — Refined church and flooring ERP project details
 - Linked the The Way Church project to its live website at thewaychurch.ph.
 - Folded the generic ERP card into the existing confidential AI Proposal Workspace card and documented its current workflow, workspace controls, work types, export formats, and handoff features.

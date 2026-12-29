@@ -33,6 +33,7 @@ FEATURED_WORK_IDS = (
     "aria-modal",
     "hermes-modal",
     "drivexp-modal",
+    "the-way-church-website-modal",
     "mvp-school-mis-modal",
     "openclaw-modal",
 )
