@@ -12,6 +12,10 @@ Format:
 
 ---
 
+## 2026-12-29 — Refined church and flooring ERP project details
+- Linked the The Way Church project to its live website at thewaychurch.ph.
+- Folded the generic ERP card into the existing confidential AI Proposal Workspace card and documented its current workflow, workspace controls, work types, export formats, and handoff features.
+
 ## 2026-12-29 — Added The Way Church and US flooring ERP work
 - Added portfolio copy for The Way Church's website and ongoing church dashboard build.
 - Added portfolio, CV, résumé, and knowledge-base copy for the ERP created for a US flooring company.

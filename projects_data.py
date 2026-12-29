@@ -9,19 +9,11 @@ def get_projects():
                     "id": "the-way-church-website-modal",
                     "category_id": "the-way-church",
                     "title": "The Way Church Website & Dashboard",
-                    "card_description": "Created The Way Church's public website for visitors in Iloilo City and am building its church dashboard for ongoing digital operations.",
-                    "tags": ["Next.js", "React", "TypeScript", "Web Development", "Dashboard"],
+                    "card_description": "Created The Way Church's public website in Iloilo City, now live at thewaychurch.ph, and am building its church dashboard.",
+                    "tags": ["Next.js 16", "React", "TypeScript", "Live Website", "Dashboard"],
                     "has_modal": False,
+                    "container_link": "https://thewaychurch.ph",
                     "placeholder_icon": """<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z\"/><path d=\"M4 5.5v16\"/><path d=\"M8 7h8M8 11h8M8 15h5\"/></svg>""",
-                },
-                {
-                    "id": "us-flooring-erp-modal",
-                    "category_id": "us-flooring-erp",
-                    "title": "ERP System — US Flooring Company",
-                    "card_description": "Created an enterprise resource planning (ERP) system for a US flooring company, bringing internal workflows and business operations into one connected platform.",
-                    "tags": ["ERP", "Business Systems"],
-                    "has_modal": False,
-                    "placeholder_icon": """<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18M8 4v16M8 13h4M14 13h4M8 17h4M14 17h4\"/></svg>""",
                 },
                 {
                     "id": "mvp-school-mis-modal",
@@ -103,10 +95,10 @@ def get_projects():
                 {
                     "id": "ai-proposal-builder-modal",
                     "category_id": "ai-proposal-builder",
-                    "title": "AI Proposal Builder — Confidential Client",
-                    "card_description": "AI proposal tool that auto-fills project info from pasted lead notes, computes an audit-grade estimate, and auto-drafts the proposal. Now a full workspace: multiple floor systems per job, exact bid pricing, bulk-discount and county remodel tax, one consistent price across every screen and file, automatic Dropbox filing, and a customer-portal handoff. Built for a US commercial flooring client under NDA.",
-                    "modal_description": "A full-stack AI tool that replaces manual proposal creation: a lead intake form where Claude auto-fills project fields from pasted email or call notes, a live-editable estimate, and a reactive proposal preview — every screen and generated file showing one consistent price. It handles multiple floor systems per job, exact bid pricing from the estimator's own numbers, bulk discounts and Kansas county remodel tax, and user-added extra materials. Finished files auto-file to the team Dropbox, and a proposal can be sent to the customer portal for online approval. The estimate screen was optimized from ~15s to ~2s. Now sits in a workspace with Projects, Pipeline, History, and Admin. Built under NDA for a US commercial flooring client.",
-                    "tags": ["Next.js", "FastAPI", "Claude AI", "Python", "Docker", "Tailwind CSS", "React"],
+                    "title": "ERP & AI Proposal Workspace — Confidential Client",
+                    "card_description": "Enterprise resource planning workspace for a US commercial flooring company. AI-assisted intake, live estimating, Epoxy/Polish/Combo work types, project history, admin controls, multi-format exports, and customer handoff.",
+                    "modal_description": "A full-stack ERP-style workspace for a US commercial flooring company that takes a job from raw notes to a reviewed estimate and finished proposal. AI Autofill drafts project fields and estimate flags from pasted lead notes with a reasoning trail, while the live spreadsheet-style estimate keeps pricing editable and recalculates as you work. The workflow supports Epoxy, Polish, and Combo jobs, multiple floor systems, extras, remodel tax, and bulk pricing. Every project autosaves and appears in a shared workspace with Active/Inactive filtering, History, Trash, and Admin controls. Final output includes estimate .xlsx, proposal .docx, and proposal PDF files, with Dropbox filing and customer-portal handoff. Built under NDA for a US commercial flooring client.",
+                    "tags": ["ERP", "Next.js", "FastAPI", "Claude AI", "HyperFormula", "Python", "Docker", "React"],
                     "image": "images/AI-Proposal-Tool/01-intake.png",
                     "has_modal": True,
                     "gallery": [
@@ -116,25 +108,26 @@ def get_projects():
                     "problem": """<p>Creating proposals manually required experienced staff, took significant time per job, and produced inconsistent outputs. Key pain points included:</p><ul><li>Unstructured intake interviews missed key project details</li><li>Estimate computation required manual formula management in Excel</li><li>Proposal documents were drafted separately, so edits to the estimate fell out of sync with the proposal</li><li>No single tool covered the full intake-to-proposal workflow</li></ul>""",
                     "tools": ["Next.js 14", "Tailwind CSS", "FastAPI", "Python 3.11", "Claude Sonnet 4.6", "openpyxl", "python-docx", "Docker"],
                     "workflow": [
-                        {"number": 1, "text": "<strong>Lead Intake:</strong> A structured intake form captures project info. Paste raw email or call notes and Claude auto-fills the project fields — no manual data entry required."},
-                        {"number": 2, "text": "<strong>AI Field Inference:</strong> Claude reads the lead notes and infers structured values (scope, square footage, work type, contact), pre-filling the estimate."},
-                        {"number": 3, "text": "<strong>Estimate Review:</strong> All values are editable inline in a spreadsheet view. Totals recompute live. Estimate downloads as a formatted .xlsx file."},
-                        {"number": 4, "text": "<strong>Proposal Drafting:</strong> Claude auto-drafts the proposal document from the estimate values. A split-layout preview updates reactively as any field is edited."},
-                        {"number": 5, "text": "<strong>Export:</strong> Final estimate (.xlsx) and proposal (.docx) download directly from the browser with one click."}
+                        {"number": 1, "text": "<strong>AI Intake:</strong> Paste raw lead notes and Claude drafts the project fields, estimate flags, and proposal wording with a reasoning trail for review."},
+                        {"number": 2, "text": "<strong>Live Estimate Review:</strong> Edit the spreadsheet-style estimate in the browser. HyperFormula recalculates totals as values change, with support for Epoxy, Polish, and Combo work types."},
+                        {"number": 3, "text": "<strong>Proposal Review:</strong> Review scope, schedule, exclusions, texture, and tax handling while the proposal stays tied to the canonical estimate values."},
+                        {"number": 4, "text": "<strong>ERP Workspace:</strong> Drafts autosave and remain available in a shared Projects dashboard with Active/Inactive filters, History, Trash, and Admin controls."},
+                        {"number": 5, "text": "<strong>Generate and Handoff:</strong> Produce estimate .xlsx, proposal .docx, and proposal PDF files, then file them to Dropbox or hand the proposal to the customer portal."}
                     ],
                     "features_title": "Key Features",
                     "features": [
-                        {"title": "AI Autofill from Lead Notes", "text": "Paste a raw email or call notes and Claude infers and fills the structured project fields — scope, square footage, work type, and contact — eliminating manual intake entry."},
-                        {"title": "Live Estimate Computation", "text": "Inline-editable spreadsheet with totals that recompute in real time, mirroring the Excel formula chain in Python."},
-                        {"title": "Reactive Proposal Drafting", "text": "Proposal document updates live as estimate values change — no copy-paste or manual re-entry required."},
-                        {"title": "Multiple Floor Systems + Exact Pricing", "text": "Prices several floor systems in one job from the estimator's own numbers, with bulk discounts, county remodel tax, and user-added extra materials — one consistent price across every screen and file."},
-                        {"title": "Auto Dropbox Filing + Portal Handoff", "text": "Finished .xlsx and .docx files auto-file to the team Dropbox, and a proposal can be sent to the customer portal for online approval."},
-                        {"title": "Human-in-the-Loop by Design", "text": "Final pricing, scope narrative, and exclusion review stay with the human. The estimate screen was optimized from ~15s to ~2s."}
+                        {"title": "AI Autofill with Reasoning Trail", "text": "Paste raw lead notes and Claude drafts project fields, estimate flags, and proposal wording while showing why each suggestion was made."},
+                        {"title": "Live Estimate Workspace", "text": "Edit estimate cells inline with HyperFormula recalculation, keeping totals responsive while the estimator reviews and adjusts the numbers."},
+                        {"title": "Epoxy, Polish, and Combo Jobs", "text": "Automatically detect the work type from square-foot inputs, allow an on-screen override, and keep multiple floor systems, extras, and trade-specific pricing in one job."},
+                        {"title": "Estimate-to-Proposal Consistency", "text": "Proposal fields stay tied to the canonical estimate values, eliminating copy-paste drift across the review screens and generated files."},
+                        {"title": "Projects, History, Trash, and Admin", "text": "Autosaved drafts appear in a shared Projects workspace with Active/Inactive filtering, a history log, trash recovery, and admin access controls."},
+                        {"title": "Three-Format Export + Handoff", "text": "Generate estimate .xlsx, proposal .docx, and proposal PDF files, then file them to Dropbox or send the proposal to the customer portal."},
+                        {"title": "Human-in-the-Loop by Design", "text": "The system accelerates intake and drafting while the estimator keeps control of pricing, scope narrative, tax handling, and final review."}
                     ],
                     "impact": [
-                        {"value": "Exact Bid", "label": "Multi-System Pricing", "icon_type": "check"},
-                        {"value": "Auto-Filed", "label": "Dropbox + Portal", "icon_type": "trend"},
-                        {"value": "NDA", "label": "Confidential Client", "icon_type": "time"}
+                        {"value": "ERP", "label": "Proposal Workspace", "icon_type": "check"},
+                        {"value": "3 Formats", "label": "XLSX + DOCX + PDF", "icon_type": "trend"},
+                        {"value": "NDA", "label": "US Flooring Company", "icon_type": "time"}
                     ]
                 },
                 {

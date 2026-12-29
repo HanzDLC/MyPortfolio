@@ -27,7 +27,7 @@
 - Helping certify Filipino Virtual Professionals as part of company mission
 
 ### Volunteer Backend Engineer — The Way Church (Current)
-- Created The Way Church's public website and is building the church dashboard.
+- Created The Way Church's public website in Iloilo City, now live at https://thewaychurch.ph, and is building the church dashboard.
 
 ### AI Specialist — US commercial flooring company (May 2026 – Present, Remote · NDA)
 - Public description (resume / LinkedIn only): "AI Specialist building lead-response and proposal automations for a US commercial flooring company."
@@ -111,7 +111,8 @@
 - Building the church dashboard for ongoing digital operations.
 
 ### ERP System — US Flooring Company
-- Created an enterprise resource planning (ERP) system for a US flooring company.
+- Created an enterprise resource planning (ERP) workspace for a US commercial flooring company.
+- Features include AI-assisted intake with a reasoning trail, live HyperFormula estimates, Epoxy/Polish/Combo work types, autosaved project history, Active/Inactive filtering, History, Trash, Admin controls, three-format export, Dropbox filing, and customer-portal handoff.
 
 ---
 
