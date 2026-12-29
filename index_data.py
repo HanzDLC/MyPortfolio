@@ -130,6 +130,12 @@ def get_about_content():
                 "text": "I also enjoy music and playing guitar, and joining contests has helped me grow more confident, creative, and comfortable performing under pressure."
             }
         ],
+        "volunteer_work": {
+            "role": "Volunteer Backend Engineer",
+            "organization": "The Way Church",
+            "status": "Current",
+            "description": "Created The Way Church's public website and am building its church dashboard.",
+        },
         "placeholders": [
             {
                 "label": "About Photo",

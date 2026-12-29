@@ -208,6 +208,7 @@ def build(cfg):
                 "Lead-Response and Proposal Automations", "Remote")
     bullets([
         "Building lead-response and proposal automations for a US commercial flooring company",
+        "Built an enterprise resource planning (ERP) system for a US flooring company",
         ("Built an AI proposal tool", " that auto-fills project fields from pasted lead notes, "
          "computes a live-editable estimate, and auto-drafts the proposal with .xlsx/.docx export "
          "(Next.js, FastAPI, Claude)"),
@@ -239,6 +240,10 @@ def build(cfg):
                                            "messaging (Telegram/Discord/Slack) — migrated from "
                                            "OpenClaw."),
     ])
+
+    section_title("Volunteer Experience")
+    role_header("Volunteer Backend Engineer", "Present", "The Way Church", "Volunteer")
+    bullets(["Created The Way Church's public website and am building its church dashboard."])
 
     section_title("Certifications")
     bullets([

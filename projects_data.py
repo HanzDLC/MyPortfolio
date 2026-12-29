@@ -6,6 +6,24 @@ def get_projects():
             "icon_svg": """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/><path d="M12 18v2"/><path d="M8 10l-2 2 2 2"/><path d="M16 10l2 2-2 2"/></svg>""",
             "projects": [
                 {
+                    "id": "the-way-church-website-modal",
+                    "category_id": "the-way-church",
+                    "title": "The Way Church Website & Dashboard",
+                    "card_description": "Created The Way Church's public website for visitors in Iloilo City and am building its church dashboard for ongoing digital operations.",
+                    "tags": ["Next.js", "React", "TypeScript", "Web Development", "Dashboard"],
+                    "has_modal": False,
+                    "placeholder_icon": """<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z\"/><path d=\"M4 5.5v16\"/><path d=\"M8 7h8M8 11h8M8 15h5\"/></svg>""",
+                },
+                {
+                    "id": "us-flooring-erp-modal",
+                    "category_id": "us-flooring-erp",
+                    "title": "ERP System — US Flooring Company",
+                    "card_description": "Created an enterprise resource planning (ERP) system for a US flooring company, bringing internal workflows and business operations into one connected platform.",
+                    "tags": ["ERP", "Business Systems"],
+                    "has_modal": False,
+                    "placeholder_icon": """<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18M8 4v16M8 13h4M14 13h4M8 17h4M14 17h4\"/></svg>""",
+                },
+                {
                     "id": "mvp-school-mis-modal",
                     "category_id": "mvp-school-mis",
                     "title": "School MIS & ECR System (Completed)",

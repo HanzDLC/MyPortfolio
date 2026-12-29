@@ -26,9 +26,13 @@
 - Right hand of CTO; leads development of ARIA, DriveXP, OpenClaw, Hermes
 - Helping certify Filipino Virtual Professionals as part of company mission
 
+### Volunteer Backend Engineer — The Way Church (Current)
+- Created The Way Church's public website and is building the church dashboard.
+
 ### AI Specialist — US commercial flooring company (May 2026 – Present, Remote · NDA)
 - Public description (resume / LinkedIn only): "AI Specialist building lead-response and proposal automations for a US commercial flooring company."
-- ⚠️ Under NDA: do NOT disclose the client's name, people, workflows, prompts, systems, or source code in any portfolio, video, public post, or marketing material without written approval. Only the one-line description above is cleared for public use.
+- Created an enterprise resource planning (ERP) system for the US flooring company.
+- ⚠️ Under NDA: do NOT disclose the client's name, people, workflows, prompts, or source code in any portfolio, video, public post, or marketing material. Generic descriptions that retain the company-level anonymity, including the ERP description above, are cleared for public use.
 
 ---
 
@@ -101,6 +105,13 @@
 - **Stack**: Hermes (Nous Research), Python, Cron Scheduler, Telegram/Discord/Slack gateway, Hermes WebUI
 - **Purpose**: Migrated all OpenClaw agents via `hermes claw migrate`; adds persistent cross-session memory, native cron automations, multi-platform messaging, self-improving skill capture
 - **Access**: Hermes WebUI via SSH tunnel; three-panel browser interface
+
+### The Way Church Website & Dashboard
+- Created the public website for The Way Church in Iloilo City.
+- Building the church dashboard for ongoing digital operations.
+
+### ERP System — US Flooring Company
+- Created an enterprise resource planning (ERP) system for a US flooring company.
 
 ---
 

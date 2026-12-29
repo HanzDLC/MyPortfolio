@@ -12,6 +12,10 @@ Format:
 
 ---
 
+## 2026-12-29 — Added The Way Church and US flooring ERP work
+- Added portfolio copy for The Way Church's website and ongoing church dashboard build.
+- Added portfolio, CV, résumé, and knowledge-base copy for the ERP created for a US flooring company.
+
 ## 2026-05-25 — Landing page showreel (Remotion 30s video)
 - New `remotion-landing/` Remotion project (React + TypeScript) renders a 30s 1920×1080 showreel → [static/Videos/portfolio-showreel.mp4](static/Videos/portfolio-showreel.mp4) + poster [static/images/showreel-poster.jpg](static/images/showreel-poster.jpg).
 - Wired into [templates/index.html](templates/index.html) as a new `<section class="showreel">` between the Hero and the tool marquee (`autoplay muted loop playsinline`). CSS `.showreel__frame` / `.showreel__video` added in [static/styles.css](static/styles.css) (16:9 glass frame + glow, mirrors `.hero-v3__photo-wrap`).
